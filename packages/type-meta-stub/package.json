@@ -1,0 +1,8 @@
+{
+  "name": "@deepseek-ai/dsh-type-meta",
+  "version": "0.0.1-rc.1",
+  "private": true,
+  "type": "module",
+  "main": "index.js",
+  "types": "index.d.ts"
+}

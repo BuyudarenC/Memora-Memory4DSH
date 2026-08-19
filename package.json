@@ -1,0 +1,16 @@
+{
+  "name": "memora",
+  "private": true,
+  "description": "Memora — cross-session persistent memory for DeepSeek Harness",
+  "scripts": {
+    "prepare": "tsc -b",
+    "build": "tsc -b",
+    "clean": "tsc -b --clean"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.0"
+  },
+  "overrides": {
+    "@deepseek-ai/dsh-type-meta": "workspace:*"
+  }
+}

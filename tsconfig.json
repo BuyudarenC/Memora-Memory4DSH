@@ -1,0 +1,8 @@
+{
+  "files": [],
+  "references": [
+    { "path": "packages/memory" },
+    { "path": "packages/memory-local" },
+    { "path": "packages/tool-memory" }
+  ]
+}
